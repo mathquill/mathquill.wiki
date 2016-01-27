@@ -21,7 +21,7 @@ var MQ = MathQuill.getInterface(1);
 var newMathField = MQ.MathField($('#new-math-field')[0]);
 var existingMathField = MQ($('#existing-math-field')[0]);
 ```
-Interface version 1 should be bug-compatible with the `dev` branch; improvements are being made starting with interface version 2. Both will be supported on all v0.10.x releases; the v1.0.0 release onwards is expected to drop interface version 1, possibly more.
+Interface version 1 should be bug-compatible with the `dev` branch, and will be supported on all v0.10.x releases; the v1.0.0 release onwards is expected to drop interface version 1. You'll probably have upgraded to a later interface version to take advantage of new features anyway.
 
 One quirk is that there is no longer a unique API object for each actual, "physical" math field, but they do now have a unique `.id`:
 ```js
