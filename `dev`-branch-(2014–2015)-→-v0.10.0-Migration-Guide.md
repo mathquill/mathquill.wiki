@@ -1,3 +1,6 @@
+_This is a DRAFT until v0.10.0 [ships](https://github.com/mathquill/mathquill/milestones/v0.10.0)._
+***
+
 _If you use the `dev` branch from before [Feb 2014][], see the [[v0.9.x → v0.10.0 Migration Guide]]._
 
 Since [Feb 2014][], the `dev` branch has featured a `MathQuill` global function much like the `jQuery` global function, which returns bona fide API objects with bona fide API methods. In v0.10.0, the most important API change from the `dev` branch is "interface versioning" ([#459][], [#495][]) so that the MathQuill API can maintain strict backwards compatibility while discouraging legacy/deprecated usage, without impairing usability of the API.
