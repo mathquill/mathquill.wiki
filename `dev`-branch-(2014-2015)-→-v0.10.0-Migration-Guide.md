@@ -20,3 +20,7 @@ var existingMathField = MQ($('#existing-math-field')[0]);
 ```
 
 Interface version 1 should be bug-compatible with the `dev` branch; improvements are being made starting with interface version 2. Both will be supported on all v0.10.x releases; the v1.0.0 release onwards is expected to drop interface version 1, possibly more.
+
+Other breaking changes from `dev` to v0.10.0:
+
+If you use the `dev` branch from between Feb and Oct 2014 and call any of the 4 "Global Behavior Options" functions (`MathQuill.disableCharsWithoutOperand()`, `MathQuill.addCharsThatBreakOutOfSupSub()`, `MathQuill.addAutoCommands()`, or `MathQuill.overrideAutoUnitalicized()`), they have since been [reorganized](https://github.com/mathquill/mathquill/pull/336) into [configuration options](https://github.com/mathquill/mathquill/tree/dev#configuration-options).
