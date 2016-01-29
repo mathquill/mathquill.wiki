@@ -1,11 +1,13 @@
 _This is a DRAFT until v0.10.0 [ships](https://github.com/mathquill/mathquill/milestones/v0.10.0)._
 ***
 
-_If you use the `dev` branch from before [Feb 2014][], see the [[v0.9.x → v0.10.0 Migration Guide]]._
-
-Since [Feb 2014][], the `dev` branch has featured a `MathQuill` global function much like the `jQuery` global function, that returns bona fide API objects with bona fide API methods. In v0.10.0, the most important API change from the `dev` branch is "interface versioning" ([#459][], [#495][]) so that the MathQuill API can maintain strict backwards compatibility while discouraging legacy/deprecated usage, without impairing usability of the API.
+_If you use the `.mathquill(...)` jQuery plugin from the `dev` branch before [Feb 2014][], see the [[v0.9.x → v0.10.0 Migration Guide]]._
 
 [Feb 2014]: https://github.com/mathquill/mathquill/pull/238
+
+Summary: should be **one small change** for you. Pains were taken to preserve bug-for-bug compatibility with the `dev` branch, with a few exceptions.
+
+The one important API change from the `dev` branch to v0.10.0 is "interface versioning" ([#459][], [#495][]) so that the MathQuill API can maintain strict backwards compatibility while discouraging legacy/deprecated usage, without impairing usability of the API.
 [#459]: https://github.com/mathquill/mathquill/pull/459
 [#495]: https://github.com/mathquill/mathquill/pull/495
 
@@ -21,7 +23,11 @@ var MQ = MathQuill.getInterface(1);
 var newMathField = MQ.MathField($('#new-math-field')[0]);
 var existingMathField = MQ($('#existing-math-field')[0]);
 ```
-Interface version 1 should be bug-compatible with the `dev` branch, and will be supported on all v0.10.x releases; the v1.0.0 release onwards is expected to drop interface version 1. You'll probably have upgraded to a later interface version to take advantage of new features anyway.
+(Obviously, you can even avoid the rename by doing `MathQuill = MathQuill.getInterface(1);`.)
+
+Once you've done so, you should find interface version 1 strictly backwards-compatible with the `dev` branch with 2 exceptions (noted below). Interface version 1 will be supported on all v0.10.x releases; the v1.0.0 release onwards will drop it, but hopefully you'll have already upgraded to take advantage of new features by then.
+
+###### API objects not unique
 
 One quirk is that there is no longer a unique API object for each actual, "physical" math field, but they do now have a unique `.id`:
 ```js
@@ -37,6 +43,6 @@ MQ(mathFieldSpan).id in setOfMathFields // => true
 staticMath.id in setOfMathFields // => false
 ```
 
-###### Other breaking changes from `dev` to v0.10.0
+###### "Global Behavior Options"
 
 If you use the `dev` branch from between Feb and Oct 2014 and call any of the 4 "Global Behavior Options" functions (`MathQuill.disableCharsWithoutOperand()`, `MathQuill.addCharsThatBreakOutOfSupSub()`, `MathQuill.addAutoCommands()`, or `MathQuill.overrideAutoUnitalicized()`), they have since been [reorganized](https://github.com/mathquill/mathquill/pull/336) into [configuration options](https://github.com/mathquill/mathquill/tree/dev#configuration-options).
