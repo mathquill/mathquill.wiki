@@ -23,7 +23,7 @@ var MQ = MathQuill.getInterface(1);
 var newMathField = MQ.MathField($('#new-math-field')[0]);
 var existingMathField = MQ($('#existing-math-field')[0]);
 ```
-(Obviously, you can even avoid the rename by doing `MathQuill = MathQuill.getInterface(1);`.)
+(Obviously, you can avoid even the rename by doing `MathQuill = MathQuill.getInterface(1);`.)
 
 Once you've done so, you should find interface version 1 strictly backwards-compatible with the `dev` branch with 2 exceptions (noted below). Interface version 1 will be supported on all v0.10.x releases; the v1.0.0 release onwards will drop it, but hopefully you'll have already upgraded to take advantage of new features by then.
 
