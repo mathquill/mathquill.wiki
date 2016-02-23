@@ -1,6 +1,3 @@
-_This is a DRAFT until v0.10.0 [ships](https://github.com/mathquill/mathquill/milestones/v0.10.0)._
-***
-
 _If you use the `.mathquill(...)` jQuery plugin from the `dev` branch before [Feb 2014][], see the [[v0.9.x → v0.10.0 Migration Guide]]._
 
 [Feb 2014]: https://github.com/mathquill/mathquill/pull/238
@@ -45,4 +42,4 @@ staticMath.id in setOfMathFields // => false
 
 ###### "Global Behavior Options"
 
-If you use the `dev` branch from between Feb and Oct 2014 and call any of the 4 "Global Behavior Options" functions (`MathQuill.disableCharsWithoutOperand()`, `MathQuill.addCharsThatBreakOutOfSupSub()`, `MathQuill.addAutoCommands()`, or `MathQuill.overrideAutoUnitalicized()`), they have since been [reorganized](https://github.com/mathquill/mathquill/pull/336) into [configuration options](https://github.com/mathquill/mathquill/tree/dev#configuration-options).
+If you use the `dev` branch from between Feb and Oct 2014 and call any of the 4 "Global Behavior Options" functions (`MathQuill.disableCharsWithoutOperand()`, `MathQuill.addCharsThatBreakOutOfSupSub()`, `MathQuill.addAutoCommands()`, or `MathQuill.overrideAutoUnitalicized()`), they have since been [reorganized](https://github.com/mathquill/mathquill/pull/336) into [configuration options](https://github.com/mathquill/mathquill#configuration-options).
